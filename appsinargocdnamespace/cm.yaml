@@ -4,6 +4,6 @@ metadata:
   name: example-configmap
   namespace: argocd
 data:
-  timestamp: "1795868818"
+  timestamp: "1795897750"
   database: mongodb
   database_uri: mongodb://localhost:27017
