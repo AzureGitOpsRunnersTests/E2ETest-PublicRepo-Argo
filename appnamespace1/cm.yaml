@@ -4,6 +4,6 @@ metadata:
   name: example-configmap
   namespace: appnamespace1
 data:
-  timestamp: "1797809672"
+  timestamp: "1797820878"
   database: mongodb
   database_uri: mongodb://localhost:27017
